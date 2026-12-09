@@ -317,131 +317,63 @@ footer.pied .mentions{opacity:.9;}
   .exemple .grille{grid-template-columns:1fr 1fr;}
   .signature{grid-template-columns:1fr;}
 }
+.partie{font-size:14.5px;color:var(--navy);font-weight:700;margin:18px 0 8px}
+.essentiel{border:2px solid var(--navy);padding:4px 16px 14px;margin:0 0 24px}
+details.cal summary{cursor:pointer;font-weight:700;color:var(--blue)}
+table.cal{width:100%;border-collapse:collapse;font-size:12.5px;margin-top:8px}table.cal th,table.cal td{border:1px solid var(--gris-clair);padding:3px 6px;text-align:right;background:#fff}table.cal th{background:var(--sky);color:var(--navy)}
 </style>
 </head>
 <body>
 
 <div class="bandeau-fictif">Document fictif à usage pédagogique</div>
-
 <div class="page">
-
   <header class="entete">
     <p class="marque">TMK Performances</p>
     <h1>Informations précontractuelles européennes normalisées<br>en matière de crédit aux consommateurs (FIPEN)</h1>
-    <p class="sous-titre">Modèle réglementaire : annexe à l'article R. 312-5 du code de la consommation — version applicable aux offres émises <strong>avant le 20 novembre 2026</strong></p>
+    <p class="sous-titre">Modèle réglementaire : annexe à l'article R. 312-5 du code de la consommation — version <strong>en vigueur depuis le 20 novembre 2026</strong> (décret n° 2026-105 du 19 février 2026)</p>
     <div class="fil-parcours">IOBSP Niveau 2 — Journée 3 · Crédit à la consommation et trésorerie · Fiche de référence</div>
   </header>
-
   <main>
-
-    <p class="avertissement">« Un crédit vous engage et doit être remboursé.<br>Vérifiez vos capacités de remboursement avant de vous engager. »</p>
-
-    <div class="repere reforme">
-      <span class="hors-doc">Hors document — repère TMK</span>
-      <span class="titre-repere">À lire d'abord : ce modèle a été remplacé</span>
-      Pour les offres émises <strong>depuis le 20 novembre 2026</strong>, l'annexe à l'article R. 312-5 a été remplacée par le décret n° 2026-105 du 19 février 2026. Le modèle ci-dessous reste celui des offres émises avant cette date, que vous rencontrerez encore pendant plusieurs années. Utilisez-le pour apprendre à lire une FIPEN, rubrique par rubrique ; ne le remettez jamais à un client pour une offre nouvelle.
-    </div>
-
+    <p class="avertissement">Attention ! Un crédit coûte de l'argent et doit être remboursé</p>
     <div class="chapeau">
-      <p><strong>Comment lire cette fiche.</strong> Les rubriques, leur ordre et les phrases explicatives en italique sont <strong>imposés par le modèle réglementaire</strong> : le prêteur ne peut ni les modifier, ni en changer l'ordre. Seules les cases de droite sont renseignées par le prêteur ou l'intermédiaire.</p>
-      <p>Les encadrés dorés et bleus signalés <em>« hors document »</em> sont des commentaires pédagogiques TMK : ils ne figurent jamais sur une FIPEN remise à un client.</p>
+      <p><strong>Comment lire cette fiche.</strong> Les rubriques, leur ordre et les phrases explicatives en italique viennent du <strong>modèle réglementaire</strong>. Seules les cases de droite sont renseignées par le prêteur ou l'intermédiaire.</p>
+      <p>Les encadrés signalés <em>« hors document »</em> sont des commentaires pédagogiques TMK : ils ne figurent jamais sur une FIPEN remise à un client. Les lignes « sans objet » sont laissées ici pour vous montrer tout le modèle ; sur une vraie fiche, le prêteur peut les supprimer.</p>
+      <p>Pour une offre émise avant le 20 novembre 2026, c'est l'ancien modèle qui s'applique : <a href="iobsp_credit_consommation_m1_fipen_ancien_modele.html">voir l'ancien modèle</a>.</p>
     </div>
-
-    <!-- ================= 1 ================= -->
-    <h2 class="section"><span class="num">1</span>Identité et coordonnées du prêteur / de l'intermédiaire de crédit</h2>
-
-    <table class="fipen">
-      <thead><tr><th>Rubrique</th><th>Information communiquée</th></tr></thead>
-      <tbody>
-        <tr>
-          <td class="libelle"><strong>Prêteur</strong><br>Adresse<br>Numéro de téléphone (*)<br>Adresse électronique (*)<br>Adresse internet (*)</td>
-          <td class="valeur">
-            <strong>CRÉDIRIVE FINANCEMENT</strong> — société anonyme au capital de 45 000 000 €<br>
-            Établissement de crédit spécialisé agréé par l'ACPR<br>
-            12 rue des Tanneurs, 59000 Lille<br>
-            03 20 00 00 00<br>
-            contact@credirive-financement.example<br>
-            www.credirive-financement.example
-          </td>
-        </tr>
-        <tr>
-          <td class="libelle"><span class="cas-echeant">Le cas échéant</span><strong>Intermédiaire de crédit</strong><br>Adresse<br>Numéro de téléphone (*)<br>Adresse électronique (*)</td>
-          <td class="valeur">
-            <strong>CABINET NORDIS CRÉDIT</strong> — SARL au capital de 20 000 €<br>
-            Mandataire non exclusif d'établissement de crédit (MIOBSP)<br>
-            Immatriculé à l'ORIAS sous le n° 26 000 000 — www.orias.fr<br>
-            3 place du Marché, 59100 Roubaix<br>
-            03 20 11 11 11 — contact@nordis-credit.example<br>
-            Rémunération : commission versée par le prêteur, aucun frais facturé à l'emprunteur avant le versement des fonds
-          </td>
-        </tr>
-      </tbody>
-    </table>
-
-    <div class="repere">
-      <span class="hors-doc">Hors document — repère TMK</span>
-      <span class="titre-repere">Ce que l'IOBSP doit ajouter à la FIPEN</span>
-      La FIPEN ne comporte que l'identité et l'adresse de l'intermédiaire. Les autres informations dues par l'IOBSP — catégorie d'immatriculation, numéro ORIAS, existence ou non d'un lien capitalistique ou d'un mandat exclusif, nombre d'établissements dont il distribue les produits, modalités de réclamation et de médiation — relèvent de l'article <strong>R. 519-24 du code monétaire et financier</strong> et doivent être communiquées <strong>sur un support durable, avant la conclusion du contrat</strong>, en complément de la FIPEN.
-      <ul>
-        <li>Aucune somme ne peut être perçue de l'emprunteur avant le versement effectif des fonds (art. <strong>L. 519-6 CMF</strong>).</li>
-        <li>La FIPEN est remise <strong>gratuitement</strong> et n'engage pas l'emprunteur : ce n'est ni une offre de contrat, ni une acceptation.</li>
-      </ul>
-    </div>
-
-    <!-- ================= 2 ================= -->
-    <h2 class="section"><span class="num">2</span>Description des principales caractéristiques du crédit</h2>
-
-    <table class="fipen">
-      <thead><tr><th>Rubrique</th><th>Information communiquée</th></tr></thead>
-      <tbody>
-        <tr>
-          <td class="libelle"><strong>Le type de crédit</strong></td>
-          <td class="valeur">Prêt personnel amortissable à taux fixe, non affecté, à échéances constantes</td>
-        </tr>
-        <tr>
-          <td class="libelle"><strong>Le montant total du crédit</strong><span class="explication">Il s'agit du plafond ou du total des sommes rendues disponibles en vertu du contrat de crédit.</span></td>
-          <td class="valeur"><span class="montant">10 000,00 €</span> — total des sommes rendues disponibles (crédit non renouvelable, sans réserve d'argent)</td>
-        </tr>
-        <tr>
-          <td class="libelle"><strong>Les conditions de mise à disposition des fonds</strong><span class="explication">Il s'agit de la façon dont vous obtiendrez l'argent et du moment auquel vous l'obtiendrez.</span></td>
-          <td class="valeur">Versement en <strong>une seule fois</strong> par virement sur le compte bancaire désigné par l'emprunteur.<br>Aucun versement ne peut intervenir avant l'expiration d'un délai de <strong>7 jours</strong> à compter de l'acceptation de l'offre de contrat de crédit (art. L. 312-25 c. consom.).</td>
-        </tr>
-        <tr>
-          <td class="libelle"><strong>La durée du contrat de crédit</strong></td>
-          <td class="valeur"><span class="montant">48 mois</span> (4 ans), à compter du versement des fonds</td>
-        </tr>
-        <tr>
-          <td class="libelle"><strong>Les échéances et, le cas échéant, l'ordre dans lequel les échéances seront affectées</strong></td>
-          <td class="valeur">
-            Vous devrez payer ce qui suit :<br>
-            <strong>48 mensualités de <span class="montant">231,97 €</span></strong>, hors assurance facultative, prélevées le 5 de chaque mois, la première intervenant un mois après le versement des fonds.<br><br>
-            Les intérêts et/ou les frais seront dus de la façon suivante : les intérêts sont calculés chaque mois sur le capital restant dû ; <strong>chaque échéance s'impute d'abord sur les frais éventuels et les intérêts, puis sur le capital</strong>. Un tableau d'amortissement détaillant la répartition de chaque échéance est annexé au contrat.
-          </td>
-        </tr>
-        <tr>
-          <td class="libelle"><strong>Le montant total que vous devrez payer</strong><span class="explication">Il s'agit du montant du capital emprunté majoré des intérêts et des frais éventuels liés à votre crédit.</span></td>
-          <td class="valeur"><span class="montant">11 134,56 €</span><br>soit 10 000,00 € de capital + 1 134,56 € de coût total du crédit (hors assurance facultative)</td>
-        </tr>
-        <tr>
-          <td class="libelle"><span class="cas-echeant">Le cas échéant</span><strong>Crédit consenti sous la forme d'un délai de paiement ou lié à la fourniture d'un bien ou d'un service déterminé</strong><br>Nom du bien / service — Prix au comptant</td>
-          <td class="valeur"><span class="neant">Sans objet — crédit non affecté.</span></td>
-        </tr>
-        <tr>
-          <td class="libelle"><span class="cas-echeant">Le cas échéant</span><strong>En cas de location avec option d'achat</strong><br>Description du bien — Prix de vente final au terme de la location</td>
-          <td class="valeur"><span class="neant">Sans objet.</span></td>
-        </tr>
-        <tr>
-          <td class="libelle"><span class="cas-echeant">Le cas échéant</span><strong>Sûretés exigées</strong><span class="explication">Il s'agit d'une description de la sûreté que vous devez fournir en relation avec le contrat de crédit.</span></td>
-          <td class="valeur"><span class="neant">Aucune sûreté personnelle ni réelle n'est exigée.</span></td>
-        </tr>
-        <tr>
-          <td class="libelle"><span class="cas-echeant">Le cas échéant</span><strong>Les remboursements n'entraînent pas un amortissement immédiat du capital.</strong></td>
-          <td class="valeur"><span class="neant">Sans objet — chaque échéance amortit immédiatement une fraction du capital.</span></td>
-        </tr>
-      </tbody>
-    </table>
-
-    <div class="exemple">
+    <h2 class="section">Informations essentielles</h2>
+    <div class="essentiel">
+    <p class="partie">Partie I — toujours sur la première page</p>
+<table class="fipen"><thead><tr><th scope=col>Rubrique</th><th scope=col>Information communiquée</th></tr></thead><tbody>
+<tr><td class="libelle"><strong>Prêteur</strong></td><td class="valeur"><strong>CRÉDIRIVE FINANCEMENT</strong></td></tr>
+<tr><td class="libelle"><span class="cas-echeant">Le cas échéant</span><strong>Intermédiaire de crédit</strong></td><td class="valeur"><strong>CABINET NORDIS CRÉDIT</strong></td></tr>
+<tr><td class="libelle"><strong>Montant total du crédit</strong><span class=explication>Il s'agit du plafond ou du total des sommes mises à disposition au titre du contrat de crédit. Pour les opérations de location avec option d'achat, il s'agit du prix au comptant du bien loué.</span></td><td class="valeur"><span class="montant">10 000,00 €</span></td></tr>
+<tr><td class="libelle"><strong>Durée du contrat de crédit</strong></td><td class="valeur"><span class="montant">48 mois</span></td></tr>
+<tr><td class="libelle"><strong>Le taux débiteur ou, le cas échéant, les différents taux débiteurs qui s'appliquent au contrat de crédit</strong></td><td class="valeur"><span class="montant">5,37 % l'an</span> — <strong>taux fixe</strong> pendant toute la durée du contrat</td></tr>
+<tr><td class="libelle"><strong>Taux annuel effectif global (TAEG)</strong><span class=explication>Il s'agit du coût total exprimé en pourcentage annuel du montant total du crédit. Le TAEG vous permet de comparer différentes offres.</span></td><td class="valeur"><span class="montant">5,50 %</span></td></tr>
+<tr><td class="libelle"><strong>Montant total que vous devrez payer</strong><span class=explication>Il s'agit du montant du capital emprunté majoré des intérêts et des coûts éventuels liés à votre crédit.</span></td><td class="valeur"><span class="montant">11 134,56 €</span><br>soit 10 000,00 € de crédit + 1 134,56 € de coût total du crédit</td></tr>
+<tr><td class="libelle"><span class="cas-echeant">Le cas échéant</span><strong>Le crédit est consenti sous la forme d'un paiement différé pour des biens ou des services précis ou est un crédit affecté</strong><br>Nom du bien/service — Prix au comptant<br>En cas de location avec option d'achat : description du bien loué, prix à acquitter en cas d'achat en fin de location</td><td class="valeur"><span class="neant">Sans objet — prêt personnel non affecté.</span></td></tr>
+<tr><td class="libelle"><strong>Frais et indemnités en cas de retard de paiement</strong></td><td class="valeur">En cas de retard de paiement, les sommes dues produisent des intérêts au <strong>taux du prêt, soit 5,37 % l'an</strong>, jusqu'à leur règlement.<br>En cas de défaillance, le prêteur peut exiger le remboursement immédiat du capital restant dû et demander une indemnité de <strong>8 %</strong> de ce capital ; s'il ne l'exige pas, l'indemnité est de 8 % des échéances échues impayées, ou de 4 % des échéances reportées s'il accepte un report (art. L. 312-39 et D. 312-16 c. consom.).</td></tr>
+</tbody></table>
+<p class="partie">Partie II — sur la première page ou, à défaut de place, sur la deuxième</p><table class="fipen"><thead><tr><th scope=col>Rubrique</th><th scope=col>Information communiquée</th></tr></thead><tbody>
+<tr><td class="libelle"><strong>Les échéances et, le cas échéant, l'ordre selon lequel elles sont réparties</strong></td><td class="valeur">Vous devrez payer ce qui suit : <strong>48 mensualités de <span class="montant">231,97 €</span></strong>, le 5 de chaque mois.<br>Les intérêts seront dus de la façon suivante : ils sont calculés chaque mois sur le capital restant dû ; chaque échéance paie d'abord les intérêts, puis le capital.</td></tr>
+<tr><td class="libelle"><strong>Avertissement relatif aux conséquences des défauts ou retards de paiement</strong><span class=explication>Les défauts ou retards de paiement risquent d'avoir de graves conséquences pour vous (par exemple vente forcée) et de vous rendre plus difficile l'obtention d'un crédit à l'avenir.</span></td><td class="valeur">Un incident de paiement caractérisé entraîne votre inscription au FICP, tenu par la Banque de France.</td></tr>
+<tr><td class="libelle"><strong>Droit de rétractation</strong><span class=explication>Vous disposez d'un délai de 14 jours calendaires pour revenir sur votre engagement vis-à-vis du contrat de crédit.</span></td><td class="valeur"><span class="oui">Oui</span></td></tr>
+<tr><td class="libelle"><strong>Remboursement anticipé</strong><span class=explication>Vous avez le droit de procéder à tout moment au remboursement anticipé, total ou partiel, du crédit.</span></td><td class="valeur"><span class="oui">Oui</span><br>Aucune indemnité ne sera due sur ce crédit (voir partie 3).</td></tr>
+<tr><td class="libelle"><strong>Prêteur</strong><br>Adresse géographique<br>Numéro de téléphone<br>Adresse électronique<br>Adresse internet (*)</td><td class="valeur"><strong>CRÉDIRIVE FINANCEMENT</strong><br>12 rue des Tanneurs, 59000 Lille<br>03 20 00 00 00<br>contact@credirive-financement.example<br>www.credirive-financement.example</td></tr>
+<tr><td class="libelle"><span class="cas-echeant">Le cas échéant</span><strong>Intermédiaire de crédit</strong><br>Adresse géographique<br>Numéro de téléphone<br>Adresse électronique<br>Adresse internet (*)</td><td class="valeur"><strong>CABINET NORDIS CRÉDIT</strong><br>3 place du Marché, 59100 Roubaix<br>03 20 11 11 11<br>contact@nordis-credit.example</td></tr>
+</tbody></table>
+</div><div class="repere "><span class="hors-doc">Hors document — repère TMK</span><span class="titre-repere">Ce que l'IOBSP ajoute à la FIPEN</span>La fiche ne donne que l'identité et les coordonnées de l'intermédiaire. Le reste — catégorie et numéro d'immatriculation à l'ORIAS, réclamations, liens avec les établissements, exclusivité — relève de l'article <strong>R. 519-20 du code monétaire et financier</strong>.
+<ul><li>Aucune somme ne peut être perçue de l'emprunteur avant le versement effectif des fonds (art. <strong>L. 519-6</strong> du même code).</li><li>La FIPEN n'engage pas l'emprunteur : ce n'est ni une offre de contrat, ni une acceptation.</li></ul></div>
+<h2 class="section"><span class="num">1</span>Description des principales caractéristiques du produit de crédit</h2>
+<table class="fipen"><thead><tr><th scope=col>Rubrique</th><th scope=col>Information communiquée</th></tr></thead><tbody>
+<tr><td class="libelle"><strong>Le type de crédit</strong></td><td class="valeur">Prêt personnel amortissable à taux fixe, non affecté, à échéances constantes</td></tr>
+<tr><td class="libelle"><strong>Les conditions régissant la mise à disposition des fonds</strong><span class=explication>Il s'agit de la façon dont vous obtiendrez l'argent et du moment auquel vous l'obtiendrez.</span></td><td class="valeur">Versement en <strong>une seule fois</strong>, par virement sur le compte bancaire de l'emprunteur, après l'acceptation du contrat et l'accord du prêteur.</td></tr>
+<tr><td class="libelle"><span class="cas-echeant">Le cas échéant</span><strong>Sûretés exigées</strong><span class=explication>Il s'agit d'une description de la sûreté que vous devez fournir en relation avec le contrat de crédit.</span></td><td class="valeur"><span class="neant">Aucune.</span></td></tr>
+<tr><td class="libelle"><span class="cas-echeant">Le cas échéant</span><strong>Les remboursements n'entraînent pas un amortissement immédiat du capital.</strong></td><td class="valeur"><span class="neant">Sans objet — chaque échéance rembourse une part du capital.</span></td></tr>
+<tr><td class="libelle"><span class="cas-echeant">Le cas échéant</span><strong>Le prix a été personnalisé, en tout ou partie, sur la base d'une prise de décision automatisée.</strong></td><td class="valeur"><span class="neant">Sans objet — le taux est celui du barème du prêteur, identique pour tous.</span></td></tr>
+</tbody></table>
+<div class="repere reforme"><span class="hors-doc">Hors document — repère TMK</span><span class="titre-repere">Versement des fonds : le délai de 7 jours a disparu</span>Jusqu'au 19 novembre 2026, aucun versement n'était possible pendant les 7 jours suivant l'acceptation. Depuis le 20 novembre 2026, l'article <strong>L. 312-25</strong> interdit seulement tout paiement <strong>avant l'acceptation du contrat</strong>. Le droit de rétractation de 14 jours demeure : si le client se rétracte après le versement, il rembourse le capital et les intérêts courus, au plus tard 30 jours après l'envoi de sa rétractation (art. L. 312-26).</div>
+<div class="exemple">
       <div class="titre-ex">Exemple chiffré — crédit à la consommation de 10 000 € sur 48 mois</div>
       <div class="grille">
         <div class="cellule"><span class="k">Montant total du crédit</span><span class="v">10 000,00 €</span></div>
@@ -459,28 +391,11 @@ footer.pied .mentions{opacity:.9;}
       </div>
     </div>
 
-    <!-- ================= 3 ================= -->
-    <h2 class="section"><span class="num">3</span>Coût du crédit</h2>
-
-    <table class="fipen">
-      <thead><tr><th>Rubrique</th><th>Information communiquée</th></tr></thead>
-      <tbody>
-        <tr>
-          <td class="libelle"><strong>Le taux débiteur ou, le cas échéant, les différents taux débiteurs qui s'appliquent au contrat de crédit</strong></td>
-          <td class="valeur"><span class="montant">5,37 % l'an</span> — <strong>taux fixe</strong> pendant toute la durée du contrat.<br>Aucune indexation, aucune période de validité limitée, aucune procédure de révision : le taux ne peut être modifié en cours de contrat, ni par décision du prêteur, ni par l'évolution d'un indice.<br>Taux mensuel correspondant : 0,4475 %.</td>
-        </tr>
-        <tr>
-          <td class="libelle"><strong>Taux annuel effectif global (TAEG)</strong><span class="explication">Il s'agit du coût total exprimé en pourcentage annuel du montant total du crédit. Le TAEG vous permet de comparer différentes offres.</span></td>
-          <td class="valeur">
-            <span class="montant">5,50 % — TAEG fixe</span><br><br>
-            <strong>Exemple représentatif :</strong> pour un crédit de 10 000,00 € remboursé en 48 mensualités de 231,97 € (hors assurance facultative), le montant total dû est de 11 134,56 € et le coût total du crédit de 1 134,56 €.<br>
-            <strong>Hypothèses retenues :</strong> contrat exécuté aux dates convenues et sans incident ; taux débiteur fixe de 5,37 % maintenu jusqu'au terme ; versement unique des fonds ; frais de dossier nuls ; assurance facultative non souscrite ; aucun autre service accessoire.
-          </td>
-        </tr>
-        <tr>
-          <td class="libelle"><strong>Est-il obligatoire, pour l'obtention même du crédit ou conformément aux clauses et conditions commerciales, de contracter :</strong><br>— <strong>une assurance liée au crédit ?</strong></td>
-          <td class="valeur">
-            <span class="non">Non</span> — l'assurance emprunteur est <strong>facultative</strong> et son refus est sans incidence sur l'octroi du crédit ni sur le taux proposé.<br><br>
+    <h2 class="section"><span class="num">2</span>Coûts du crédit</h2>
+<table class="fipen"><thead><tr><th scope=col>Rubrique</th><th scope=col>Information communiquée</th></tr></thead><tbody>
+<tr><td class="libelle"><span class="cas-echeant">Le cas échéant</span><strong>Les différents taux débiteurs qui s'appliquent au contrat de crédit</strong></td><td class="valeur"><span class="neant">Sans objet — un seul taux, fixe, de 5,37 %.</span></td></tr>
+<tr><td class="libelle"><strong>Exemple représentatif illustrant le taux annuel effectif global (TAEG) et le montant total dû par l'emprunteur</strong></td><td class="valeur">Pour un crédit de 10 000,00 € remboursé en 48 mensualités de 231,97 € : TAEG fixe de <strong>5,50 %</strong>, montant total dû de 11 134,56 €.<br><strong>Hypothèses :</strong> versement unique des fonds, première échéance un mois après, taux fixe de 5,37 %, aucun frais de dossier, assurance facultative non souscrite.</td></tr>
+<tr><td class="libelle"><strong>Est-il obligatoire de souscrire, pour l'obtention du crédit ou pour son obtention aux conditions particulières prévues par les clauses et conditions commerciales :<br>— une police d'assurance garantissant le crédit ?</strong><span class=explication>Si les coûts de ces services ne sont pas connus du prêteur, ils ne sont pas inclus dans le TAEG.</span></td><td class="valeur"><span class="non">Non</span> — l'assurance emprunteur est <strong>facultative</strong> et son refus est sans incidence sur l'octroi du crédit ni sur le taux proposé.<br><br>
             Assurance proposée à titre facultatif : garanties décès, perte totale et irréversible d'autonomie, incapacité temporaire totale de travail.<br>
             Coût exprimé à l'aide d'un exemple chiffré :<br>
             • cotisation mensuelle constante : <span class="montant">9,50 €</span> (soit 0,095 % du capital initial par mois) ;<br>
@@ -488,187 +403,55 @@ footer.pied .mentions{opacity:.9;}
             • taux annuel effectif de l'assurance (TAEA) : <span class="montant">2,19 %</span> ;<br>
             • mensualité assurance comprise : <span class="montant">241,47 €</span> — montant total dû assurance comprise : 11 590,56 €.<br><br>
             <em>Vous pouvez souscrire une assurance équivalente auprès de l'assureur de votre choix.</em>
-          </td>
-        </tr>
-        <tr>
-          <td class="libelle">— <strong>un autre service accessoire ?</strong><span class="explication">Si les coûts de ces services ne sont pas connus du prêteur, ils ne sont pas inclus dans le TAEG.</span></td>
-          <td class="valeur"><span class="non">Non</span> — aucun service accessoire (compte, carte, garantie complémentaire) n'est exigé pour l'obtention du crédit.</td>
-        </tr>
-        <tr>
-          <td class="libelle"><strong>Montant des frais liés à l'exécution du contrat de crédit</strong></td>
-          <td class="valeur"><strong>Frais de dossier : <span class="montant">0 €</span></strong> — aucun frais n'est perçu à la mise en place du crédit.</td>
-        </tr>
-        <tr>
-          <td class="libelle"><span class="cas-echeant">Le cas échéant</span><strong>Montant des frais de tenue d'un ou de plusieurs comptes</strong>, si ce ou ces comptes sont nécessaires aux opérations de mise à disposition des fonds ou de paiement des échéances</td>
-          <td class="valeur"><span class="neant">Néant — l'ouverture d'un compte auprès du prêteur n'est pas exigée ; les fonds sont virés et les échéances prélevées sur le compte bancaire habituel de l'emprunteur.</span></td>
-        </tr>
-        <tr>
-          <td class="libelle"><span class="cas-echeant">Le cas échéant</span><strong>Montant des frais liés à l'utilisation d'un moyen de paiement déterminé</strong> (par exemple une carte de crédit)</td>
-          <td class="valeur"><span class="neant">Néant — aucune carte ni moyen de paiement spécifique n'est associé au crédit.</span></td>
-        </tr>
-        <tr>
-          <td class="libelle"><span class="cas-echeant">Le cas échéant</span><strong>Montant de tout autre frais lié au contrat de crédit</strong></td>
-          <td class="valeur">Frais de rejet de prélèvement : <span class="montant">20,00 €</span> par incident (plafond légal applicable aux personnes physiques n'agissant pas pour des besoins professionnels).<br>Frais de duplicata de tableau d'amortissement : gratuit.</td>
-        </tr>
-        <tr>
-          <td class="libelle"><span class="cas-echeant">Le cas échéant</span><strong>Conditions dans lesquelles les frais liés au contrat de crédit susmentionnés peuvent être modifiés</strong></td>
-          <td class="valeur"><span class="neant">Les frais indiqués ci-dessus sont fixes pendant toute la durée du contrat et ne peuvent faire l'objet d'aucune modification unilatérale.</span></td>
-        </tr>
-        <tr>
-          <td class="libelle"><span class="cas-echeant">Le cas échéant</span><strong>Obligation de payer des frais de notaire</strong></td>
-          <td class="valeur"><span class="neant">Non — aucun acte notarié n'est requis.</span></td>
-        </tr>
-        <tr>
-          <td class="libelle"><strong>Frais en cas de défaillance de l'emprunteur</strong><span class="explication">Les impayés risquent d'avoir de graves conséquences pour vous et de vous empêcher d'obtenir un nouveau crédit.</span></td>
-          <td class="valeur">
-            En cas de défaillance, le prêteur pourra :<br>
-            • soit exiger le <strong>remboursement immédiat du capital restant dû</strong>, majoré des intérêts échus et non payés, et réclamer une indemnité de <strong>8 % du capital restant dû</strong> ;<br>
-            • soit accepter la poursuite du contrat et réclamer une indemnité de <strong>4 %</strong> des échéances reportées.<br>
-            Les sommes restant dues produisent intérêt au <strong>taux débiteur du contrat, soit 5,37 % l'an</strong>, jusqu'à leur règlement effectif.<br>
-            L'emprunteur défaillant est susceptible d'être inscrit au <strong>FICP</strong> tenu par la Banque de France.
-          </td>
-        </tr>
-      </tbody>
-    </table>
-
-    <div class="repere alerte">
+          </td></tr>
+<tr><td class="libelle"><strong>— un autre contrat de service accessoire ?</strong></td><td class="valeur"><span class="non">Non</span></td></tr>
+</tbody></table>
+<table class="fipen"><caption>Coûts liés</caption><tbody>
+<tr><td class="libelle"><span class="cas-echeant">Le cas échéant</span><strong>Frais pour la tenue d'un ou de plusieurs comptes obligatoires pour enregistrer tant les opérations de paiement que les prélèvements</strong></td><td class="valeur"><span class="neant">Néant — aucun compte n'est exigé chez le prêteur.</span></td></tr>
+<tr><td class="libelle"><span class="cas-echeant">Le cas échéant</span><strong>Montant des coûts d'utilisation d'un moyen particulier de paiement (par exemple une carte de crédit)</strong></td><td class="valeur"><span class="neant">Néant.</span></td></tr>
+<tr><td class="libelle"><span class="cas-echeant">Le cas échéant</span><strong>Tout autre coût lié au contrat de crédit</strong></td><td class="valeur">Frais de dossier : <span class="montant">0 €</span></td></tr>
+<tr><td class="libelle"><span class="cas-echeant">Le cas échéant</span><strong>Conditions dans lesquelles les coûts susmentionnés liés au contrat de crédit peuvent être modifiés</strong></td><td class="valeur"><span class="neant">Sans objet.</span></td></tr>
+<tr><td class="libelle"><span class="cas-echeant">Le cas échéant</span><strong>Obligation de payer des frais de notaire</strong></td><td class="valeur"><span class="neant">Non.</span></td></tr>
+</tbody></table>
+<div class="repere alerte">
       <span class="hors-doc">Hors document — repère TMK</span>
       <span class="titre-repere">Le piège du TAEG en entretien</span>
       Le TAEG (5,50 %) est <strong>toujours supérieur ou égal au taux débiteur</strong> (5,37 %) : il intègre les intérêts, les frais obligatoires et le coût des services rendus obligatoires pour l'obtention du crédit. Ici les frais sont nuls : l'écart provient uniquement du passage d'un <em>taux nominal proportionnel</em> à un <em>taux actuariel annuel</em>.<br>
       L'assurance étant <strong>facultative</strong>, son coût n'entre pas dans le TAEG mais fait l'objet d'un indicateur distinct, le <strong>TAEA</strong> (2,19 %). Comparer deux offres sur la seule mensualité est une erreur : c'est le TAEG, à montant et durée identiques, qui permet la comparaison.
     </div>
 
-    <!-- ================= 4 ================= -->
-    <h2 class="section"><span class="num">4</span>Autres aspects juridiques importants</h2>
-
-    <table class="fipen">
-      <thead><tr><th>Rubrique</th><th>Information communiquée</th></tr></thead>
-      <tbody>
-        <tr>
-          <td class="libelle"><strong>Droit de rétractation</strong><span class="explication">Vous disposez d'un délai de quatorze jours calendaires pour revenir sur votre engagement vis-à-vis du contrat de crédit.</span></td>
-          <td class="valeur">
-            <span class="oui">Oui</span> — 14 jours calendaires révolus à compter de l'acceptation de l'offre de contrat de crédit.<br>
-            Le droit s'exerce au moyen du <strong>bordereau détachable</strong> joint à l'offre, adressé au prêteur avant l'expiration du délai. La rétractation est gratuite et n'a pas à être motivée.
-          </td>
-        </tr>
-        <tr>
-          <td class="libelle"><strong>Remboursement anticipé</strong><span class="explication">Vous avez le droit de procéder à tout moment au remboursement anticipé, total ou partiel, du crédit.</span></td>
-          <td class="valeur"><span class="oui">Oui</span> — à tout moment, en totalité ou en partie, sans formalité autre qu'une demande écrite. Le décompte est établi gratuitement par le prêteur.</td>
-        </tr>
-        <tr>
-          <td class="libelle"><span class="cas-echeant">Le cas échéant</span><strong>Le prêteur a droit à une indemnité en cas de remboursement anticipé.</strong></td>
-          <td class="valeur">
-            Conformément à l'article <strong>L. 312-34 du code de la consommation</strong>, aucune indemnité n'est due lorsque le montant remboursé par anticipation n'excède pas <strong>10 000 €</strong> sur une période de douze mois.<br>
-            Au-delà de ce seuil, l'indemnité serait de <strong>1 %</strong> du montant remboursé si la durée restante excède un an, et de <strong>0,5 %</strong> dans le cas contraire, sans pouvoir dépasser le montant des intérêts que l'emprunteur aurait payés jusqu'au terme.<br>
-            <strong>Dans le cas présent, le capital restant dû étant au plus égal à 10 000 €, aucune indemnité ne peut être exigée.</strong>
-          </td>
-        </tr>
-        <tr>
-          <td class="libelle"><strong>Le prêteur doit, dans le cadre de la procédure d'octroi du crédit, consulter le fichier national des incidents de remboursement des crédits aux particuliers.</strong></td>
-          <td class="valeur"><span class="oui">Oui</span> — le FICP est consulté avant toute décision d'octroi, ainsi qu'avant toute augmentation du montant du crédit. La consultation est tracée et conservée.</td>
-        </tr>
-        <tr>
-          <td class="libelle"><strong>Droit à un projet de contrat de crédit</strong><span class="explication">Vous avez le droit d'obtenir gratuitement, sur demande, un exemplaire du projet de contrat de crédit. Cette disposition ne s'applique pas si, au moment de la demande, le prêteur n'est pas disposé à conclure le contrat de crédit avec vous.</span></td>
-          <td class="valeur"><span class="oui">Oui</span> — remise gratuite et immédiate, sur simple demande, en agence ou par voie électronique sur support durable.</td>
-        </tr>
-        <tr>
-          <td class="libelle"><strong>Le délai pendant lequel le prêteur est lié par les informations précontractuelles</strong></td>
-          <td class="valeur">Ces informations sont valables <strong>du 11 août 2026 au 25 août 2026</strong> inclus.<br><em>À ne pas confondre avec le maintien de l'offre de contrat de crédit, que le prêteur est tenu de maintenir pendant 15 jours à compter de sa remise à l'emprunteur.</em></td>
-        </tr>
-        <tr>
-          <td class="libelle">Informations complémentaires</td>
-          <td class="valeur">Toutes les informations complémentaires que le prêteur souhaite donner sont fournies dans un document distinct annexé à la présente fiche : notice d'assurance facultative, fiche standardisée d'information sur l'assurance emprunteur, tableau d'amortissement prévisionnel.</td>
-        </tr>
-      </tbody>
-    </table>
-
-    <!-- ================= 5 ================= -->
-    <h2 class="section"><span class="num">5</span>Le cas échéant — informations complémentaires en cas de vente à distance de services financiers (art. L. 222-1 c. consom.)</h2>
-
-    <p style="font-size:13.5px;margin:0 0 12px;"><em>Rubrique à compléter uniquement lorsque le crédit est commercialisé à distance. Elle est renseignée ci-dessous à titre d'illustration.</em></p>
-
-    <table class="fipen">
-      <caption>a) Informations relatives au prêteur</caption>
-      <tbody>
-        <tr>
-          <td class="libelle"><span class="cas-echeant">Le cas échéant</span><strong>Représentant du prêteur dans l'État membre dans lequel vous résidez</strong></td>
-          <td class="valeur"><span class="neant">Sans objet — le prêteur exerce directement en France.</span></td>
-        </tr>
-        <tr>
-          <td class="libelle"><strong>Enregistrement</strong></td>
-          <td class="valeur">CRÉDIRIVE FINANCEMENT — RCS Lille Métropole 000 000 000, agréé en qualité d'établissement de crédit spécialisé, inscrit au registre des agents financiers (REGAFI).</td>
-        </tr>
-        <tr>
-          <td class="libelle"><strong>L'autorité de surveillance</strong></td>
-          <td class="valeur">Autorité de contrôle prudentiel et de résolution (ACPR), 4 place de Budapest, CS 92459, 75436 Paris Cedex 09.</td>
-        </tr>
-      </tbody>
-    </table>
-
-    <table class="fipen">
-      <caption>b) Informations relatives au contrat de crédit</caption>
-      <tbody>
-        <tr>
-          <td class="libelle"><strong>Exercice du droit de rétractation</strong></td>
-          <td class="valeur">Délai de 14 jours calendaires révolus à compter de l'acceptation de l'offre. Le bordereau détachable, ou toute déclaration dénuée d'ambiguïté, doit être adressé à : CRÉDIRIVE FINANCEMENT — Service Rétractation, 12 rue des Tanneurs, 59000 Lille. À défaut d'exercice dans le délai, le contrat de crédit devient définitif et doit être exécuté selon les modalités convenues.</td>
-        </tr>
-        <tr>
-          <td class="libelle"><strong>La législation sur laquelle le prêteur se fonde pour établir des relations avec vous avant la conclusion du contrat de crédit</strong></td>
-          <td class="valeur">Droit français — code de la consommation, livre III, titre I<sup>er</sup>, chapitre II (crédit à la consommation).</td>
-        </tr>
-        <tr>
-          <td class="libelle"><strong>Clause concernant la législation applicable au contrat de crédit et/ou la juridiction compétente</strong></td>
-          <td class="valeur">Le contrat est régi par le droit français. Les litiges relèvent des juridictions françaises compétentes, sans préjudice des règles protectrices applicables au consommateur.</td>
-        </tr>
-        <tr>
-          <td class="libelle"><strong>Régime linguistique</strong></td>
-          <td class="valeur">Les informations et les conditions contractuelles seront fournies en <strong>français</strong>. Avec votre accord, nous comptons communiquer en <strong>français</strong> pendant la durée du contrat de crédit.</td>
-        </tr>
-      </tbody>
-    </table>
-
-    <table class="fipen">
-      <caption>c) Informations relatives au droit de recours</caption>
-      <tbody>
-        <tr>
-          <td class="libelle"><strong>Existence de procédures extrajudiciaires de réclamation et de recours et modalités d'accès à ces procédures</strong></td>
-          <td class="valeur">
-            1<sup>re</sup> étape — Service Réclamations du prêteur : 12 rue des Tanneurs, CS 90012, 59000 Lille — reclamations@credirive-financement.example (accusé de réception sous 10 jours ouvrables, réponse sous 2 mois).<br>
-            2<sup>e</sup> étape — Médiateur de la consommation compétent, saisissable gratuitement après réclamation écrite restée sans réponse satisfaisante. Coordonnées communiquées dans la réponse du service réclamations et disponibles sur le site du prêteur.<br>
-            Le recours au médiateur suspend la prescription et reste sans préjudice de la saisine du juge.
-          </td>
-        </tr>
-      </tbody>
-    </table>
-
-    <table class="fipen">
-      <tbody>
-        <tr>
-          <td colspan="2" style="font-size:12.5px;background:#fbf8f2;">
-            <strong>(*)</strong> Les informations suivies de ce signe sont facultatives pour le prêteur.<br>
-            <strong>« Le cas échéant »</strong> : lorsque cette mention est indiquée, le prêteur doit remplir la case si l'information est pertinente pour le crédit, ou supprimer l'information correspondante ou toute la ligne si l'information ne concerne pas le type de crédit envisagé.<br>
-            <strong>[Indications entre crochets]</strong> : ces explications sont destinées au prêteur et doivent être remplacées par les informations correspondantes.
-          </td>
-        </tr>
-      </tbody>
-    </table>
-
-    <!-- ================= Remise ================= -->
-    <div class="signature">
-      <div class="case">
-        <strong>Remise de la fiche</strong><br>
-        Fiche remise le : 11 août 2026<br>
-        Par : CABINET NORDIS CRÉDIT, intermédiaire de crédit<br>
-        Support : ☐ papier &nbsp; ☐ support durable électronique
-      </div>
-      <div class="case">
-        <strong>Accusé de réception de l'emprunteur</strong><br>
-        <em>« Je reconnais avoir reçu la présente fiche d'informations précontractuelles et les explications permettant d'en apprécier la portée. »</em><br>
-        Nom, date et signature :
-      </div>
-    </div>
-
-    <div class="repere">
+    <h2 class="section"><span class="num">3</span>Autres aspects juridiques importants</h2>
+<table class="fipen"><thead><tr><th scope=col>Rubrique</th><th scope=col>Information communiquée</th></tr></thead><tbody>
+<tr><td class="libelle"><span class="cas-echeant">Le cas échéant</span><strong>Le prêteur a droit à une indemnité en cas de remboursement anticipé.</strong></td><td class="valeur">Aucune indemnité n'est due tant que le montant remboursé par anticipation ne dépasse pas <strong>10 000 €</strong> sur douze mois (art. L. 312-34 et D. 312-15 c. consom.). Ce crédit étant de 10 000 €, <strong>aucune indemnité ne peut être exigée</strong>.<br>Au-delà du seuil, elle ne dépasse pas 1 % du montant remboursé s'il reste plus d'un an de contrat, 0,5 % sinon.</td></tr>
+<tr><td class="libelle"><strong>Consultation d'une base de données</strong><span class=explication>Le prêteur doit vous informer immédiatement et sans frais du résultat de la consultation d'une base de données si une demande de crédit est rejetée sur la base d'une telle consultation.</span></td><td class="valeur">Le prêteur consulte le FICP avant d'accorder ce crédit.</td></tr>
+<tr><td class="libelle"><strong>Droit à un projet de contrat de crédit</strong><span class=explication>Vous avez le droit d'obtenir gratuitement, sur demande, un exemplaire du projet de contrat de crédit. Cette disposition s'applique si, au moment de votre demande, le prêteur est disposé à conclure le contrat de crédit avec vous.</span></td><td class="valeur"><span class="oui">Oui</span></td></tr>
+<tr><td class="libelle"><span class="cas-echeant">Le cas échéant</span><strong>Le délai pendant lequel le prêteur est lié par les informations précontractuelles</strong></td><td class="valeur">Les informations contenues dans le présent formulaire sont valables <strong>du 9 décembre 2026 au 23 décembre 2026</strong>.</td></tr>
+<tr><td class="libelle"><strong>Concernant le recours</strong><span class=explication>Vous avez le droit de recourir à des procédures extrajudiciaires de réclamation et de recours.</span></td><td class="valeur">1. Service Réclamations du prêteur : 12 rue des Tanneurs, 59000 Lille — reclamations@credirive-financement.example<br>2. Médiateur de la consommation, gratuit, après une réclamation écrite restée sans réponse satisfaisante. Ses coordonnées figurent sur le site du prêteur.</td></tr>
+<tr><td class="libelle"><strong>Avertissement concernant les conséquences juridiques et financières du non-respect</strong><span class=explication>Le non-respect des engagements liés au contrat de crédit autres que les retards ou défauts de paiement pourrait avoir de graves conséquences pour vous.</span></td><td class="valeur">Par exemple, une déclaration inexacte sur vos ressources peut conduire le prêteur à exiger le remboursement du crédit, si le contrat le prévoit.</td></tr>
+<tr><td class="libelle"><strong>Calendrier de remboursement</strong></td><td class="valeur"><strong>48 échéances mensuelles de <span class="montant">231,97 €</span></strong>, le 5 de chaque mois, du 5 février 2027 au 5 janvier 2031 (fonds versés le 5 janvier 2027). Les arrondis sont repris dans les intérêts de la dernière échéance. Aucun paiement pour service accessoire.
+<details class="cal"><summary>Afficher les 48 échéances</summary><table class="cal"><thead><tr><th scope="col">N°</th><th scope="col">Date</th><th scope="col">Échéance (€)</th><th scope="col">Intérêts (€)</th><th scope="col">Capital (€)</th><th scope="col">Restant dû (€)</th></tr></thead><tbody><tr><td>1</td><td>5 févr. 2027</td><td>231,97</td><td>44,75</td><td>187,22</td><td>9 812,78</td></tr><tr><td>2</td><td>5 mars 2027</td><td>231,97</td><td>43,91</td><td>188,06</td><td>9 624,72</td></tr><tr><td>3</td><td>5 avr. 2027</td><td>231,97</td><td>43,07</td><td>188,90</td><td>9 435,82</td></tr><tr><td>4</td><td>5 mai 2027</td><td>231,97</td><td>42,23</td><td>189,74</td><td>9 246,08</td></tr><tr><td>5</td><td>5 juin 2027</td><td>231,97</td><td>41,38</td><td>190,59</td><td>9 055,49</td></tr><tr><td>6</td><td>5 juil. 2027</td><td>231,97</td><td>40,52</td><td>191,45</td><td>8 864,04</td></tr><tr><td>7</td><td>5 août 2027</td><td>231,97</td><td>39,67</td><td>192,30</td><td>8 671,74</td></tr><tr><td>8</td><td>5 sept. 2027</td><td>231,97</td><td>38,81</td><td>193,16</td><td>8 478,58</td></tr><tr><td>9</td><td>5 oct. 2027</td><td>231,97</td><td>37,94</td><td>194,03</td><td>8 284,55</td></tr><tr><td>10</td><td>5 nov. 2027</td><td>231,97</td><td>37,07</td><td>194,90</td><td>8 089,65</td></tr><tr><td>11</td><td>5 déc. 2027</td><td>231,97</td><td>36,20</td><td>195,77</td><td>7 893,88</td></tr><tr><td>12</td><td>5 janv. 2028</td><td>231,97</td><td>35,33</td><td>196,64</td><td>7 697,24</td></tr><tr><td>13</td><td>5 févr. 2028</td><td>231,97</td><td>34,45</td><td>197,52</td><td>7 499,72</td></tr><tr><td>14</td><td>5 mars 2028</td><td>231,97</td><td>33,56</td><td>198,41</td><td>7 301,31</td></tr><tr><td>15</td><td>5 avr. 2028</td><td>231,97</td><td>32,67</td><td>199,30</td><td>7 102,01</td></tr><tr><td>16</td><td>5 mai 2028</td><td>231,97</td><td>31,78</td><td>200,19</td><td>6 901,82</td></tr><tr><td>17</td><td>5 juin 2028</td><td>231,97</td><td>30,89</td><td>201,08</td><td>6 700,74</td></tr><tr><td>18</td><td>5 juil. 2028</td><td>231,97</td><td>29,99</td><td>201,98</td><td>6 498,76</td></tr><tr><td>19</td><td>5 août 2028</td><td>231,97</td><td>29,08</td><td>202,89</td><td>6 295,87</td></tr><tr><td>20</td><td>5 sept. 2028</td><td>231,97</td><td>28,17</td><td>203,80</td><td>6 092,07</td></tr><tr><td>21</td><td>5 oct. 2028</td><td>231,97</td><td>27,26</td><td>204,71</td><td>5 887,36</td></tr><tr><td>22</td><td>5 nov. 2028</td><td>231,97</td><td>26,35</td><td>205,62</td><td>5 681,74</td></tr><tr><td>23</td><td>5 déc. 2028</td><td>231,97</td><td>25,43</td><td>206,54</td><td>5 475,20</td></tr><tr><td>24</td><td>5 janv. 2029</td><td>231,97</td><td>24,50</td><td>207,47</td><td>5 267,73</td></tr><tr><td>25</td><td>5 févr. 2029</td><td>231,97</td><td>23,57</td><td>208,40</td><td>5 059,33</td></tr><tr><td>26</td><td>5 mars 2029</td><td>231,97</td><td>22,64</td><td>209,33</td><td>4 850,00</td></tr><tr><td>27</td><td>5 avr. 2029</td><td>231,97</td><td>21,70</td><td>210,27</td><td>4 639,73</td></tr><tr><td>28</td><td>5 mai 2029</td><td>231,97</td><td>20,76</td><td>211,21</td><td>4 428,52</td></tr><tr><td>29</td><td>5 juin 2029</td><td>231,97</td><td>19,82</td><td>212,15</td><td>4 216,37</td></tr><tr><td>30</td><td>5 juil. 2029</td><td>231,97</td><td>18,87</td><td>213,10</td><td>4 003,27</td></tr><tr><td>31</td><td>5 août 2029</td><td>231,97</td><td>17,91</td><td>214,06</td><td>3 789,21</td></tr><tr><td>32</td><td>5 sept. 2029</td><td>231,97</td><td>16,96</td><td>215,01</td><td>3 574,20</td></tr><tr><td>33</td><td>5 oct. 2029</td><td>231,97</td><td>15,99</td><td>215,98</td><td>3 358,22</td></tr><tr><td>34</td><td>5 nov. 2029</td><td>231,97</td><td>15,03</td><td>216,94</td><td>3 141,28</td></tr><tr><td>35</td><td>5 déc. 2029</td><td>231,97</td><td>14,06</td><td>217,91</td><td>2 923,37</td></tr><tr><td>36</td><td>5 janv. 2030</td><td>231,97</td><td>13,08</td><td>218,89</td><td>2 704,48</td></tr><tr><td>37</td><td>5 févr. 2030</td><td>231,97</td><td>12,10</td><td>219,87</td><td>2 484,61</td></tr><tr><td>38</td><td>5 mars 2030</td><td>231,97</td><td>11,12</td><td>220,85</td><td>2 263,76</td></tr><tr><td>39</td><td>5 avr. 2030</td><td>231,97</td><td>10,13</td><td>221,84</td><td>2 041,92</td></tr><tr><td>40</td><td>5 mai 2030</td><td>231,97</td><td>9,14</td><td>222,83</td><td>1 819,09</td></tr><tr><td>41</td><td>5 juin 2030</td><td>231,97</td><td>8,14</td><td>223,83</td><td>1 595,26</td></tr><tr><td>42</td><td>5 juil. 2030</td><td>231,97</td><td>7,14</td><td>224,83</td><td>1 370,43</td></tr><tr><td>43</td><td>5 août 2030</td><td>231,97</td><td>6,13</td><td>225,84</td><td>1 144,59</td></tr><tr><td>44</td><td>5 sept. 2030</td><td>231,97</td><td>5,12</td><td>226,85</td><td>917,74</td></tr><tr><td>45</td><td>5 oct. 2030</td><td>231,97</td><td>4,11</td><td>227,86</td><td>689,88</td></tr><tr><td>46</td><td>5 nov. 2030</td><td>231,97</td><td>3,09</td><td>228,88</td><td>461,00</td></tr><tr><td>47</td><td>5 déc. 2030</td><td>231,97</td><td>2,06</td><td>229,91</td><td>231,09</td></tr><tr><td>48</td><td>5 janv. 2031</td><td>231,97</td><td>0,88</td><td>231,09</td><td>0,00</td></tr></tbody></table></details></td></tr>
+</tbody></table>
+<h2 class="section"><span class="num">4</span>Le cas échéant — informations complémentaires en cas de vente à distance de services financiers</h2>
+<p style="font-size:13.5px;margin:0 0 12px"><em>Partie remplie uniquement si le crédit est vendu à distance. Elle est renseignée ici à titre d'illustration.</em></p><table class="fipen"><caption>a) Relatives au prêteur</caption><tbody>
+<tr><td class="libelle"><span class="cas-echeant">Le cas échéant</span><strong>Représentant du prêteur dans l'État membre dans lequel vous résidez</strong></td><td class="valeur"><span class="neant">Sans objet — le prêteur exerce directement en France.</span></td></tr>
+<tr><td class="libelle"><span class="cas-echeant">Le cas échéant</span><strong>Enregistrement</strong></td><td class="valeur">RCS Lille Métropole 000 000 000</td></tr>
+<tr><td class="libelle"><span class="cas-echeant">Le cas échéant</span><strong>L'autorité de surveillance</strong></td><td class="valeur">Autorité de contrôle prudentiel et de résolution (ACPR), 4 place de Budapest, CS 92459, 75436 Paris Cedex 09</td></tr>
+</tbody></table>
+<table class="fipen"><caption>b) Relatives au contrat de crédit</caption><tbody>
+<tr><td class="libelle"><span class="cas-echeant">Le cas échéant</span><strong>Exercice du droit de rétractation</strong></td><td class="valeur">14 jours calendaires à compter de l'acceptation de l'offre, ou de la réception des conditions du contrat si elle est postérieure. Envoyez le formulaire détachable à CRÉDIRIVE FINANCEMENT — Service Rétractation, 12 rue des Tanneurs, 59000 Lille. Sans rétractation dans ce délai, le contrat doit être exécuté.</td></tr>
+<tr><td class="libelle"><span class="cas-echeant">Le cas échéant</span><strong>La législation sur laquelle le prêteur se fonde pour établir des relations avec vous avant la conclusion du contrat de crédit</strong></td><td class="valeur">Droit français</td></tr>
+<tr><td class="libelle"><span class="cas-echeant">Le cas échéant</span><strong>Clause concernant la législation applicable au contrat de crédit et/ou la juridiction compétente</strong></td><td class="valeur">Le contrat est régi par le droit français et les litiges relèvent des juridictions françaises.</td></tr>
+<tr><td class="libelle"><span class="cas-echeant">Le cas échéant</span><strong>Régime linguistique</strong></td><td class="valeur">Les informations et les conditions contractuelles seront fournies en français. Avec votre accord, nous comptons communiquer en français pendant la durée du contrat de crédit.</td></tr>
+</tbody></table>
+<table class="fipen"><tbody><tr><td colspan="2" style="font-size:12.5px;background:#fbf8f2"><strong>(*)</strong> Les informations suivies de ce signe sont facultatives pour le prêteur.<br><strong>« Le cas échéant »</strong> : le prêteur remplit la case si l'information est pertinente pour le type de crédit concerné, ou supprime l'information ou toute la ligne si elle ne l'est pas.</td></tr></tbody></table>
+<div class="repere reforme"><span class="hors-doc">Hors document — repère TMK</span><span class="titre-repere">Ce qui change par rapport à l'ancien modèle</span><ul>
+<li><strong>Les informations essentielles passent en tête</strong>, dont une partie toujours sur la première page : montant, durée, taux, TAEG, total à payer, frais de retard.</li>
+<li><strong>Nouvelle mention d'avertissement</strong> : « Attention ! Un crédit coûte de l'argent et doit être remboursé ».</li>
+<li><strong>Nouvelles rubriques</strong> : prix personnalisé par une décision automatisée, conséquences du non-respect des autres engagements, calendrier de remboursement.</li>
+<li><strong>Les recours extrajudiciaires</strong> figurent désormais pour tous les crédits, et plus seulement en cas de vente à distance.</li>
+<li><strong>Remise en temps utile</strong>, sur papier ou support durable choisi par le client. Si la fiche est fournie moins d'un jour avant l'engagement, un rappel du droit de rétractation est envoyé entre un et sept jours après la conclusion (art. L. 312-12).</li></ul>
+<em>La date d'émission de l'offre dit quel modèle s'applique : l'ancien avant le 20 novembre 2026, celui-ci depuis.</em></div>
+<div class="repere">
       <span class="hors-doc">Hors document — repère TMK</span>
       <span class="titre-repere">Ne pas confondre trois obligations distinctes</span>
       <ul>
@@ -679,27 +462,8 @@ footer.pied .mentions{opacity:.9;}
       Un IOBSP qui se contente de faire signer la FIPEN sans tracer les explications fournies ne remplit pas son obligation : c'est <strong>au professionnel</strong> qu'il revient de prouver l'exécution de ces obligations.
     </div>
 
-    <div class="repere reforme">
-      <span class="hors-doc">Hors document — repère TMK</span>
-      <span class="titre-repere">Ce qui a changé le 20 novembre 2026</span>
-      Le modèle reproduit ci-dessus est celui de l'annexe à l'article R. 312-5 du code de la consommation, <strong>applicable aux offres émises avant le 20 novembre 2026</strong>. Depuis cette date s'applique l'ordonnance n° 2025-880 du 3 septembre 2025, qui transpose la directive (UE) 2023/2225 :
-      <ul>
-        <li><strong>Champ d'application élargi</strong> : suppression du plancher de 200 €, intégration des paiements fractionnés (BNPL), des crédits gratuits, des locations avec option d'achat et des crédits de courte durée.</li>
-        <li><strong>Information précontractuelle renforcée</strong> : remise « en temps utile » avant que l'emprunteur ne soit lié, sur un support durable, avec rappel obligatoire du droit de rétractation lorsque la fiche a été fournie moins d'un jour avant la conclusion du contrat.</li>
-        <li><strong>Mise en avant des éléments essentiels</strong> : montant total du crédit, TAEG, montant total dû, durée et montant des échéances doivent apparaître de façon proéminente, en particulier sur écran.</li>
-        <li><strong>Nouvelle fiche</strong> : elle comporte des rubriques supplémentaires, notamment sur la décision automatisée et les recours extrajudiciaires.</li>
-        <li><strong>Contrats en cours</strong> : les contrats conclus et les offres émises avant le 20 novembre 2026 restent régis par le droit antérieur, sous réserve de certaines règles applicables aux crédits à durée indéterminée.</li>
-      </ul>
-      <em>Pendant la période de transition, l'IOBSP doit savoir dire sous quel régime se place l'opération qu'il présente : la date d'émission de l'offre en est la clé.</em>
-    </div>
-
-  </main>
-
-  <footer class="pied">
-    <div class="mentions">TMK Performances - N° Siret : 49841924100027 - Code NAF : 8559A</div>
-  </footer>
-
+      </main>
+  <footer class="pied"><div class="mentions">TMK Performances - N° Siret : 49841924100027 - Code NAF : 8559A</div></footer>
 </div>
-
 </body>
 </html>
